@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments (절대 올리지 말 것 - 용량 큼 & 머신 종속)
+.venv/
+venv/
+env/
+ENV/
+
+# 환경 변수 / 비밀 (혹시라도 생길 경우 대비)
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Claude Code 로컬 설정 (머신 종속)
+.claude/
+
+# OS / 에디터
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# 로그 / 캡처
+*.log
+*.mp4
+*.mov

@@ -1,0 +1,11 @@
+# 손동작 제어 프로젝트 의존성
+mediapipe==0.10.15
+numpy==1.26.4
+opencv-python==4.11.0.86
+PyAutoGUI==0.9.54
+
+# macOS 연동 (앱 목록 조회 / 내장 카메라 선택)
+pyobjc-core==12.2
+pyobjc-framework-Cocoa==12.2
+pyobjc-framework-Quartz==12.1
+pyobjc-framework-AVFoundation==12.1
